@@ -93,8 +93,11 @@ the new base. `populate.sh` needs no change (its `GitCommit` comes from git).
 - Full image build and official-images tests: fork CI (GitHub Actions,
   `.github/workflows/ci.yml`) on branch `trixie`, see
   https://github.com/vanajaygit/docker-hitch/actions?query=branch%3Atrixie.
-  **Result pending when this draft was written. Check it and update this
-  section before opening the PR.**
+  Run https://github.com/vanajaygit/docker-hitch/actions/runs/47628077015
+  passed: "Check ARGS alignment", "Generate Jobs" and the bashbrew
+  build + official-images test job all succeeded. That job builds amd64 only.
+  The arm32v7, arm64v8 and i386 builds happen on the official-images
+  infrastructure.
 - Not yet done: a live handshake check, e.g.
   `openssl s_client -groups X25519MLKEM768 -connect localhost:443` against the
   new image (needs Docker and an OpenSSL >= 3.5 client), to confirm the
