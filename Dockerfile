@@ -1,4 +1,4 @@
-FROM debian:bookworm-slim
+FROM debian:trixie-slim
 
 ARG SRCVER=1.8.0
 ARG PKGVER=1
