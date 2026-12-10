@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 
-latest_version=1.8.0-1
-other_tags="1, 1.8, 1.8.0"
+latest_version=1.8.1-1
+other_tags="1, 1.8, 1.8.1"
 
 populate_library() {
 	cat > library.hitch <<- EOF
