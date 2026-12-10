@@ -1,10 +1,10 @@
 FROM debian:trixie-slim
 
-ARG SRCVER=1.8.0
+ARG SRCVER=1.8.1
 ARG PKGVER=1
 ARG DISTVER=bullseye
 ARG PKGCOMMIT=f12ab7958bc4885f3f00311cbca5103d9e6ba794
-ARG SHASUM=62b3554d668c9d17382415db10898bf661ee76343e4ee364f904457efda6cb1eeee7cb81d7a3897734024812b64b1c0e2dc305605706d81a0c1f6030508bf7e2
+ARG SHASUM=f52a9ac6f99449c5bbf274a05b8cb46e1d0acb4baec2cc90a7486e93613e937c7700a9c6c4e9e1eec82f54fbe1ae1d89e320d7dcf02bfa44870df77bfb75dade
 
 RUN set -ex; \
     BASE_PKGS="apt-utils curl dirmngr dpkg-dev debhelper devscripts equivs fakeroot git gnupg pkg-config"; \
