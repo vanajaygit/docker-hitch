@@ -111,6 +111,7 @@ every earlier release.
   fails: OpenSSL 3.0 has no ML-KEM.
 - Fork CI (bashbrew build + official-images tests, amd64):
   https://github.com/vanajaygit/docker-hitch/actions?query=branch%3Atrixie
-  (FILL IN the run for the 1.8.1 commit). The earlier trixie-only run
-  https://github.com/vanajaygit/docker-hitch/actions/runs/47628077015 passed.
+  Run https://github.com/vanajaygit/docker-hitch/actions/runs/48459887883
+  (1.8.1 on trixie) passed: "Check ARGS alignment", "Generate Jobs" and the
+  bashbrew build + official-images test job.
   arm32v7 and i386 are built on the official-images infrastructure.
